@@ -1,14 +1,8 @@
 import './App.css'
-import { Routes, Route, Navigate } from 'react-router';
-import {TestVocacional} from './pages/vocacional/TestVocacional';
-
+import { AppRouter } from "./routes/AppRouter";
 
 function App() {
-  return (
-    <Routes>
-      <Route path="/" element={<Navigate to="/test-vocacional" replace />} />
-      <Route path="/test-vocacional" element={<TestVocacional />} />
-    </Routes>
-  );
+  return <AppRouter />;
 }
+
 export default App;
