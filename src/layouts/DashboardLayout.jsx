@@ -1,5 +1,5 @@
 import { Link, Outlet, useLocation } from "react-router-dom";
-
+import { Footer } from "../components/Footer";
 const MENU_ITEMS = [
     { path: "/simulacros", label: "Simulacros" },
     { path: "/resultados", label: "Resultados e Historial" },
@@ -68,9 +68,12 @@ const MENU_ITEMS = [
             </nav>
         </aside>
 
+        <div style={{ display: "flex", flexDirection: "column", flex: 1, minwidth: 0, backgroundColor: "#0f0e17" }}>
         <main style={{ flex: 1, overflowY: "auto" }}>
             <Outlet />
         </main>
+        <Footer />
+        </div>
         </div>
     );
 }
