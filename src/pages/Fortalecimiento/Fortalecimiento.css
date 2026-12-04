@@ -1,0 +1,202 @@
+.fortalecimiento-page {
+  width: min(100%, 1200px);
+  margin: 0 auto;
+  padding: 0 28px 32px;
+}
+
+.fortalecimiento-intro {
+  padding: 24px;
+  border: 1px solid #25213b;
+  border-radius: 9px;
+  background: #151326;
+}
+
+.fortalecimiento-intro h1 {
+  margin: 0 0 10px;
+  color: #f7f6ff;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.fortalecimiento-intro h1 span {
+  color: #45dc00;
+}
+
+.fortalecimiento-intro p {
+  max-width: 850px;
+  margin: 0;
+  color: #a4a1b9;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.areas-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.area-card {
+  --area-color: #1687ff;
+  --area-bg: #101a33;
+  min-width: 0;
+  min-height: 205px;
+  padding: 20px;
+  border: 1px solid #25213b;
+  border-radius: 10px;
+  background: #151326;
+}
+
+.area-card--reading {
+  --area-color: #45dc00;
+  --area-bg: #132413;
+}
+
+.area-card--science {
+  --area-color: #ff851b;
+  --area-bg: #2a1c17;
+}
+
+.area-card--social {
+  --area-color: #b94fff;
+  --area-bg: #241735;
+}
+
+.area-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  min-height: 48px;
+}
+
+.area-card__icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--area-color), transparent 82%);
+  border-radius: 6px;
+  color: var(--area-color);
+  background: var(--area-bg);
+}
+
+.area-card__progress-label {
+  display: grid;
+  gap: 1px;
+  padding-top: 3px;
+  color: #8d8a9e;
+  font-size: 9px;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.area-card__progress-label strong {
+  color: #f7f6ff;
+  font-size: 12px;
+}
+
+.area-card h2 {
+  margin: 10px 0 7px;
+  color: #f7f6ff;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.area-card > p {
+  min-height: 38px;
+  margin: 0;
+  color: #a4a1b9;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.area-card__progress {
+  height: 5px;
+  margin-top: 14px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #29253d;
+}
+
+.area-card__progress span {
+  display: block;
+  height: 100%;
+  background: var(--area-color);
+}
+
+.area-card__link {
+  display: flex;
+  justify-content: flex-end;
+  gap: 5px;
+  margin-top: 13px;
+  color: #45dc00;
+  font-size: 11px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.area-card__link:hover {
+  color: #83f558;
+  text-decoration: underline;
+}
+
+.area-card__link:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid #45dc00;
+  outline-offset: 4px;
+}
+
+@media (min-width: 1000px) {
+  .fortalecimiento-page {
+    padding-right: 28px;
+    padding-left: 28px;
+  }
+}
+
+@media (max-width: 560px) {
+  .fortalecimiento-page {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .fortalecimiento-intro {
+    padding: 19px;
+  }
+
+  .fortalecimiento-intro h1 {
+    font-size: 21px;
+  }
+
+  .fortalecimiento-intro p {
+    font-size: 12px;
+  }
+
+  .areas-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .area-card {
+    min-height: 185px;
+    padding: 18px;
+  }
+
+  .area-card__progress-label {
+    font-size: 9px;
+  }
+
+  .area-card h2 {
+    font-size: 15px;
+  }
+
+  .area-card > p {
+    min-height: 36px;
+    font-size: 11px;
+  }
+
+  .area-card__link {
+    font-size: 11px;
+  }
+}

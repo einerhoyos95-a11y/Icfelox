@@ -1,16 +1,22 @@
-<<<<<<< HEAD
 :root {
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: #f7f6ff;
-  background: #080619;
-  --page-bg: #080619;
-  --surface: #19163e;
-  --surface-raised: #1b1744;
-  --surface-input: #241e5b;
-  --border-color: #302b61;
+  background: #0b0916;
+  --page-bg: #0b0916;
+  --surface: #151326;
+  --surface-raised: #1b1830;
+  --surface-input: #17142e;
+  --border-color: #29253e;
   --text-primary: #f7f6ff;
-  --text-muted: #a4a1c9;
+  --text-muted: #a4a1b9;
   --accent-green: #45dc00;
+  --fondo: #0b0916;
+  --tarjeta: #151326;
+  --input: #17142e;
+  --acento: #45dc00;
+  --texto: #f7f6ff;
+  --texto-suave: #a4a1b9;
+  --borde: #29253e;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -26,6 +32,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
+  background: var(--page-bg);
 }
 
 button,
@@ -40,11 +47,3 @@ button {
 #root {
   min-height: 100vh;
 }
-=======
-body {
-  margin: 0;
-  min-height: 100vh;
-  background-color: #0f172a;
-  color: #e2e8f0;
-}
->>>>>>> 059b22ea0c9518c72fd8c7c0bdc2b182878bea4d

@@ -1,76 +1,97 @@
-import { Link, Outlet, useLocation } from "react-router-dom";
+import { NavLink, Outlet } from "react-router-dom";
+import "./DashboardLayout.css";
 
 const MENU_ITEMS = [
-    { path: "/simulacros", label: "Simulacros" },
-    { path: "/resultados", label: "Resultados e Historial" },
-    { path: "/tutor", label: "Tutor IA 24/7" },
-    { path: "/vocacional", label: "Test Vocacional" },
-    { path: "/comunidad", label: "Comunidad y Ranking" },
-    { path: "/admin", label: "Panel Admin" },
-    ];
+  { path: "/", label: "Inicio", icon: "⌂", end: true },
+  { path: "/fortalecimiento", label: "Fortalecimiento", icon: "▱" },
+  { path: "/simulacros", label: "Simulacros", icon: "▣" },
+  { path: "/tutor", label: "Asistente IA", icon: "✧" },
+  { path: "/vocacional", label: "Orientación", icon: "◉" },
+  { path: "/comunidad", label: "Ranking", icon: "⚑" },
+];
 
-    export function DashboardLayout() {
-    const location = useLocation();
+function BellIcon() {
+  return (
+    <svg
+      aria-hidden="true"
+      fill="none"
+      height="14"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="1.7"
+      viewBox="0 0 24 24"
+      width="14"
+    >
+      <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9" />
+      <path d="M10 21h4" />
+    </svg>
+  );
+}
 
-    return (
-        <div style={{ display: "flex", minHeight: "100vh", backgroundColor: "#0f0e17", color: "#f8fafc" }}>
-        <aside
-            style={{
-            width: "260px",
-            backgroundColor: "#141224",
-            borderRight: "1px solid #282542",
-            padding: "1.75rem 1.25rem",
-            display: "flex",
-            flexDirection: "column",
-            gap: "2rem",
-            }}
-        >
-            <div style={{ fontSize: "1.25rem", fontWeight: 800, letterSpacing: "0.05em", color: "#ffffff" }}>
-            ICFECLOX
-            </div>
+export function DashboardLayout() {
+  return (
+    <div className="dashboard-layout">
+      <aside className="dashboard-sidebar" aria-label="Navegación principal">
+        <NavLink className="dashboard-brand" to="/fortalecimiento">
+          <span className="dashboard-brand__mark" aria-hidden="true">▮▮</span>
+          <span>ICFELOX</span>
+        </NavLink>
 
-            <nav style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
-            <span
-                style={{
-                fontSize: "0.72rem",
-                fontWeight: 700,
-                letterSpacing: "0.1em",
-                color: "#64748b",
-                marginBottom: "0.4rem",
-                paddingLeft: "0.75rem",
-                }}
+        <nav className="dashboard-navigation">
+          <span className="dashboard-navigation__title">MENÚ PRINCIPAL</span>
+          {MENU_ITEMS.map((item) => (
+            <NavLink
+              className={({ isActive }) =>
+                `dashboard-navigation__link${isActive ? " is-active" : ""}`
+              }
+              end={item.end}
+              key={item.path}
+              to={item.path}
             >
-                NAVEGACIÓN
-            </span>
+              <span aria-hidden="true">{item.icon}</span>
+              {item.label}
+            </NavLink>
+          ))}
+        </nav>
 
-            {MENU_ITEMS.map((item) => {
-                const activo = location.pathname === item.path;
-                return (
-                <Link
-                    key={item.path}
-                    to={item.path}
-                    style={{
-                    padding: "0.75rem 1rem",
-                    borderRadius: "12px",
-                    textDecoration: "none",
-                    fontSize: "0.92rem",
-                    fontWeight: activo ? 700 : 500,
-                    backgroundColor: activo ? "rgba(56, 176, 0, 0.16)" : "#1b1830",
-                    color: activo ? "#4ade80" : "#cbd5e1",
-                    border: activo ? "1px solid rgba(74, 222, 128, 0.35)" : "1px solid transparent",
-                    transition: "all 0.2s ease",
-                    }}
-                >
-                    {item.label}
-                </Link>
-                );
-            })}
-            </nav>
-        </aside>
-
-        <main style={{ flex: 1, overflowY: "auto" }}>
-            <Outlet />
-        </main>
+        <div className="dashboard-sidebar__footer">
+          <button className="dashboard-sidebar__action" type="button">
+            <span aria-hidden="true">⚙</span>
+            Configuración
+          </button>
+          <button
+            className="dashboard-sidebar__action dashboard-sidebar__action--logout"
+            type="button"
+          >
+            <span aria-hidden="true">⇥</span>
+            Cerrar Sesión
+          </button>
         </div>
-    );
+      </aside>
+
+      <main className="dashboard-main">
+        <header className="dashboard-header">
+          <label className="dashboard-search">
+            <span className="visually-hidden">Buscar recursos</span>
+            <input type="search" placeholder="Buscar recursos..." />
+          </label>
+
+          <div className="dashboard-user">
+            <button className="dashboard-notifications" type="button" aria-label="Notificaciones">
+              <BellIcon />
+              <span />
+            </button>
+            <div className="dashboard-user__details">
+              <strong>Juan Carlos</strong>
+              <span>Estudiante · 11°</span>
+            </div>
+            <span className="dashboard-user__avatar" aria-label="Juan Carlos">JC</span>
+          </div>
+        </header>
+
+        <Outlet />
+      </main>
+    </div>
+  );
 }
