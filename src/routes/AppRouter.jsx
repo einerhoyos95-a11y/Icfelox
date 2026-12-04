@@ -8,6 +8,7 @@ import { Resultados } from "../pages/resultados/Resultados";
 import { TutorIA } from "../pages/tutor/TutorIA";
 import { TestVocacional } from "../pages/vocacional/TestVocacional";
 import { Comunidad } from "../pages/comunidad/Comunidad";
+import { Ranking } from "../pages/comunidad/Ranking";
 import { Inicio } from "../pages/inicio/Inicio";
 
 
@@ -29,6 +30,7 @@ export function AppRouter() {
         <Route path="/tutor" element={<TutorIA />} />
         <Route path="/vocacional" element={<TestVocacional />} />
         <Route path="/comunidad" element={<Comunidad />} />
+        <Route path="/ranking" element={<Ranking />} />
       </Route>
 
       <Route path="*" element={<Navigate to="/" />} />

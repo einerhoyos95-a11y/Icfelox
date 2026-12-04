@@ -1,0 +1,236 @@
+.ranking-container {
+  padding: 24px;
+  color: #f8fafc;
+  background-color: #0b0e14;
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* --- Banner de Nivel --- */
+.nivel-card {
+  background-color: #131722;
+  border: 1px solid #1e2433;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nivel-circulo {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  border: 4px solid #22c55e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.2);
+}
+
+.nivel-numero {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.nivel-texto {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #22c55e;
+  margin-top: 2px;
+}
+
+.nivel-info {
+  flex: 1;
+}
+
+.nivel-info h2 {
+  margin: 0 0 4px 0;
+  font-size: 1.25rem;
+}
+
+.nivel-info p {
+  margin: 0 0 14px 0;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.xp-detalles {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  margin-bottom: 6px;
+}
+
+.xp-actual {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+.xp-faltante {
+  color: #64748b;
+}
+
+.barra-progreso {
+  width: 100%;
+  height: 8px;
+  background-color: #1e2433;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barra-relleno {
+  height: 100%;
+  background-color: #22c55e;
+  border-radius: 999px;
+}
+
+/* --- Sección de Medallas --- */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.section-header h3,
+.tabla-ranking-section h3 {
+  margin: 0 0 16px 0;
+  font-size: 1.05rem;
+}
+
+.section-header h3 {
+  margin-bottom: 0;
+}
+
+.badge-contador {
+  background-color: #1e2433;
+  color: #94a3b8;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+}
+
+.medallas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.medalla-card {
+  background-color: #131722;
+  border: 1px solid #1e2433;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.medalla-card h4 {
+  margin: 0 0 6px 0;
+  font-size: 0.95rem;
+}
+
+.medalla-card p {
+  margin: 0 0 12px 0;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.medalla-card.bloqueada {
+  opacity: 0.45;
+}
+
+.tag-desbloqueado {
+  display: inline-block;
+  background-color: rgba(34, 197, 94, 0.15);
+  color: #22c55e;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* --- Ranking Regional --- */
+.tabla-ranking-section {
+  background-color: #131722;
+  border: 1px solid #1e2433;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.lista-usuarios {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.usuario-fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background-color: #0f131c;
+  border: 1px solid transparent;
+}
+
+.usuario-fila.usuario-actual {
+  border-color: #22c55e;
+  background-color: rgba(34, 197, 94, 0.08);
+}
+
+.usuario-izq {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.posicion {
+  font-weight: 700;
+  color: #64748b;
+  width: 28px;
+}
+
+.usuario-actual .posicion {
+  color: #22c55e;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #1e2433;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.usuario-actual .avatar {
+  background-color: #22c55e;
+  color: #0b0e14;
+}
+
+.datos {
+  display: flex;
+  flex-direction: column;
+}
+
+.datos strong {
+  font-size: 0.9rem;
+}
+
+.datos span {
+  font-size: 0.78rem;
+  color: #22c55e;
+}
+
+.usuario-der {
+  color: #475569;
+}
