@@ -1,4 +1,4 @@
-import { NavLink, Outlet } from "react-router-dom";
+import { NavLink, Outlet } from "react-router";
 import "./DashboardLayout.css";
 
 const MENU_ITEMS = [
