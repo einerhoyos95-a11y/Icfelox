@@ -1,6 +1,7 @@
-import { Link, Outlet, useLocation } from "react-router-dom";
+import { Link, Outlet, useLocation } from "react-router";
 
 const MENU_ITEMS = [
+    { path: "/inicio", label: "inicio" },
     { path: "/simulacros", label: "Simulacros" },
     { path: "/resultados", label: "Resultados e Historial" },
     { path: "/tutor", label: "Tutor IA 24/7" },

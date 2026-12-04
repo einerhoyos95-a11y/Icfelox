@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 :root {
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: #f7f6ff;
@@ -40,11 +40,4 @@ button {
 #root {
   min-height: 100vh;
 }
-=======
-body {
-  margin: 0;
-  min-height: 100vh;
-  background-color: #0f172a;
-  color: #e2e8f0;
-}
->>>>>>> 059b22ea0c9518c72fd8c7c0bdc2b182878bea4d
+
