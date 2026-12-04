@@ -138,52 +138,6 @@
 }
 
 /* ==========================
-   SELECCIÓN DE ROL
-========================== */
-.reg-role-selection {
-  display: flex;
-  gap: 12px;
-  margin-bottom: 22px;
-}
-
-.reg-role-card {
-  flex: 1;
-  padding: 14px 16px;
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.06);
-  cursor: pointer;
-  transition: 0.25s ease;
-}
-
-.reg-role-card:hover {
-  border-color: rgba(57, 169, 0, 0.5);
-  background: rgba(255, 255, 255, 0.04);
-}
-
-.reg-role-card input[type="radio"] {
-  display: none;
-}
-
-.reg-role-card.reg-role-selected {
-  border-color: #39a900;
-  background: rgba(11, 15, 31, 0.5);
-  box-shadow: 0 0 10px rgba(57, 169, 0, 0.15);
-}
-
-.reg-role-name {
-  font-size: 0.95rem;
-  font-weight: 700;
-  margin-bottom: 3px;
-  color: #ffffff;
-}
-
-.reg-role-desc {
-  color: #64748b;
-  font-size: 0.8rem;
-}
-
-/* ==========================
    CAMPOS DE FORMULARIO
 ========================== */
 .reg-input-group {
@@ -342,9 +296,5 @@
 
   .reg-logo-wrapper h1 {
     font-size: 2.5rem;
-  }
-
-  .reg-role-selection {
-    flex-direction: column;
   }
 }

@@ -5,7 +5,6 @@ function Registro({ onNavigateToLogin }) {
   // Estados para los campos del formulario
   const [nombre, setNombre] = useState("");
   const [correo, setCorreo] = useState("");
-  const [rol, setRol] = useState("student");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
 
@@ -70,7 +69,6 @@ function Registro({ onNavigateToLogin }) {
     const datosRegistro = {
       nombre: nombre.trim(),
       correo: correo.trim(),
-      rol,
       password,
     };
 
@@ -122,41 +120,6 @@ function Registro({ onNavigateToLogin }) {
             <p className="reg-subtitle">
               Regístrate para comenzar en tu plataforma de estudio
             </p>
-
-            {/* Selección de rol */}
-            <div className="reg-role-selection">
-              <label
-                className={`reg-role-card ${rol === "admin" ? "reg-role-selected" : ""}`}
-                htmlFor="reg-role-admin"
-              >
-                <input
-                  type="radio"
-                  id="reg-role-admin"
-                  name="reg-role"
-                  value="admin"
-                  checked={rol === "admin"}
-                  onChange={(e) => setRol(e.target.value)}
-                />
-                <div className="reg-role-name">Administrador</div>
-                <div className="reg-role-desc">Gestión total</div>
-              </label>
-
-              <label
-                className={`reg-role-card ${rol === "student" ? "reg-role-selected" : ""}`}
-                htmlFor="reg-role-student"
-              >
-                <input
-                  type="radio"
-                  id="reg-role-student"
-                  name="reg-role"
-                  value="student"
-                  checked={rol === "student"}
-                  onChange={(e) => setRol(e.target.value)}
-                />
-                <div className="reg-role-name">Estudiante</div>
-                <div className="reg-role-desc">Ver mis pruebas</div>
-              </label>
-            </div>
 
             <form id="registroForm" onSubmit={handleSubmit} noValidate>
               {/* Nombre completo */}
