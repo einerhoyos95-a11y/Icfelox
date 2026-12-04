@@ -26,7 +26,7 @@ const MENU_ITEMS = [
             }}
         >
             <div style={{ fontSize: "1.25rem", fontWeight: 800, letterSpacing: "0.05em", color: "#ffffff" }}>
-            ICFECLOX
+            🏠 ICFECLOX
             </div>
 
             <nav style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
