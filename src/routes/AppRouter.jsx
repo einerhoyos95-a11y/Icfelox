@@ -1,4 +1,4 @@
-import { Routes, Route, Navigate } from "react-router-dom";
+import { Routes, Route, Navigate } from "react-router";
 import { AuthLayout } from "../layouts/AuthLayout";
 import { DashboardLayout } from "../layouts/DashboardLayout";
 import { Login } from "../pages/auth/Login";
@@ -22,7 +22,7 @@ export function AppRouter() {
 
       {/* VISTAS INTERNAS CON MENÚ */}
       <Route element={<DashboardLayout />}>
-        <Route path="/" element={<Inicio/>} />
+        <Route path="/inicio" element={<Inicio/>} />
         <Route path="/admin" element={<AdminUsuarios />} />
         <Route path="/simulacros" element={<Simulacros />} />
         <Route path="/resultados" element={<Resultados />} />
