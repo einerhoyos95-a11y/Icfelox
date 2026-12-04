@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import './Dashboard.css';
+import './inicio.css';
 
 const navigationItems = [
   { id: 'inicio', label: 'Inicio' },
@@ -9,7 +9,7 @@ const navigationItems = [
   { id: 'reportes', label: 'Reportes' },
 ];
 
-function Dasboard() {
+export function Inicio() {
   const [menuAbierto, setMenuAbierto] = useState(false);
   const [perfilAbierto, setPerfilAbierto] = useState(false);
   const [vistaActiva, setVistaActiva] = useState('inicio');
@@ -199,4 +199,4 @@ function Dasboard() {
   );
 }
 
-export default Dasboard;
+

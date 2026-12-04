@@ -8,6 +8,7 @@ import { Resultados } from "../pages/resultados/Resultados";
 import { TutorIA } from "../pages/tutor/TutorIA";
 import { TestVocacional } from "../pages/vocacional/TestVocacional";
 import { Comunidad } from "../pages/comunidad/Comunidad";
+import { Inicio } from "../pages/inicio/Inicio";
 
 
 export function AppRouter() {
@@ -21,7 +22,7 @@ export function AppRouter() {
 
       {/* VISTAS INTERNAS CON MENÚ */}
       <Route element={<DashboardLayout />}>
-        <Route path="/" element={<h2>Bienvenido a ICFECLOX</h2>} />
+        <Route path="/" element={<Inicio/>} />
         <Route path="/admin" element={<AdminUsuarios />} />
         <Route path="/simulacros" element={<Simulacros />} />
         <Route path="/resultados" element={<Resultados />} />
