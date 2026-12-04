@@ -254,4 +254,4 @@ function Registro({ onNavigateToLogin }) {
   );
 }
 
-export default Registro;
+export default Registro
